@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gojo-skill"
+version = "0.1.0"
+description = "Gojo Skill: video-generation skills for AI coding agents, plus a storyboard/caption/thumbnail CLI"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Gojo Sama" }]
+keywords = ["video", "motion-graphics", "ai-agent", "skills", "captions", "storyboard"]
+
+[project.scripts]
+gojo-skill = "gojo_skill.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
