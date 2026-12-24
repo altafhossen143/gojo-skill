@@ -1,5 +1,8 @@
 # Gojo Skill
 
+[![tests](https://github.com/altafhossen143/gojo-skill/actions/workflows/test.yml/badge.svg)](https://github.com/altafhossen143/gojo-skill/actions/workflows/test.yml)
+
+
 **Gojo Skill** is an open-source pack of video-generation skills for AI coding
 agents (Claude Code, Codex, Cursor, Antigravity and similar tools), plus a small
 Python CLI that turns a script into a timed storyboard, captions and a
