@@ -31,6 +31,26 @@ checked before a render is called done.
 | `skills/thumbnail-color-theory` | Pick thumbnail colour by emotion/topic; one dominant colour; 3 words max; small-size readability test |
 | `skills/ai-film-studio` | Tool map for a local AI film pipeline (ffmpeg, three.js, Blender, STT/TTS, GPU notebooks) with licence cautions |
 | `skills/content-commands` | Hook, caption, reel-script and reach methods for short-form content |
+| `skills/orbital` | Remix a Three.js 3D short: five flying CRT TVs, satellite slalom, transforming astronaut; screen text, timing, audio, MP4 export |
+
+## Guides and styles
+
+| File | What it is |
+|---|---|
+| `guides/animation-direction-checklist.md` | Movement + light + camera + sound decided before the first frame |
+| `guides/realism-prompt-cheat-sheet.md` | Layered realism prompts: subject, camera, light, material, atmosphere, particles, grade |
+| `guides/cpp-3d-styles-notes.md` | Setup notes for petergpt's cpp-3d-styles (MIT, upstream) |
+| `styles/animation-style-gallery.md` | 37 animation looks, one index, same-scene redraw method |
+| `styles/ten-animation-styles.md` | 10 style prompt lines for one scene |
+| `styles/fifty-four-style-pack.md` | 59-style catalog with recipes and build routes (ideas credited, prompts recreated) |
+| `styles/fifty-four-style-list.md` | The 59 styles as a quick list |
+
+## Community skills (credited, not ours)
+
+`community/claude-animation-skills/` vendors 16 animation style skills by
+**Artem Novitckii** under his MIT licence, unchanged and credited — see
+`CREDITS.md` for every third-party author, licence and upstream link.
+Nothing third-party is rebranded as Gojo Skill work.
 
 ## CLI
 
@@ -67,4 +87,4 @@ secrets, no copyrighted assets. See `CONTRIBUTING.md`.
 
 ## Licence
 
-MIT — see `LICENSE`.
+MIT — see `LICENSE`. Third-party material keeps its own licences — see `CREDITS.md`.
